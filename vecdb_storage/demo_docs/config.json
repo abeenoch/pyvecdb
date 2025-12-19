@@ -1,0 +1,10 @@
+{
+  "name": "demo_docs",
+  "dimension": 128,
+  "index_type": "hnsw",
+  "metric": "cosine",
+  "M": 16,
+  "ef_construction": 200,
+  "ef_search": 100,
+  "max_elements": 1000000
+}
